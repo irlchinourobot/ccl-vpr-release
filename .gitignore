@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+outputs/
+runs/
+*.pt
+metrics_*.json
+summary.json
+.DS_Store

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccl-vpr"
+version = "0.1.0"
+description = "Conference-equivalent implementation of Collaborative Continual Communicative Learning for Black-Box VPR"
+requires-python = ">=3.9"
+dependencies = ["torch", "numpy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
